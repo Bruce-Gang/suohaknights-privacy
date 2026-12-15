@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#113437">
+<title>《梭哈骑士》隐私政策 · 2G</title>
+<meta name="description" content="开发者 2G 关于《梭哈骑士》Android 试玩版 0.1.17 的隐私说明，包含启动与撤回同意、Unity 引擎读取传感器列表的说明、可选广告、存档管理和反馈方式。">
+<style>
+*{box-sizing:border-box}
+html{font:100%/1.85 system-ui,"PingFang SC","Microsoft YaHei",sans-serif;color:#223637;background:#fff}
+body,h1,h2,p{margin:0}
+main,header>div,footer>div{width:min(100% - 2.5rem,46rem);margin:auto}
+header{color:#fff;background:#113437;border-bottom:4px solid #d4a552}
+header>div{padding:2.3rem 0 2.1rem}
+.brand{display:flex;align-items:center;gap:.8rem;font-weight:600;letter-spacing:.12em;color:#ffdf95}
+svg{width:2rem;height:2rem}
+h1{font-size:clamp(1.6rem,5vw,2.3rem);letter-spacing:.02em;line-height:1.4;margin:1rem 0 .6rem}
+.time{color:#d6e7e7;font-size:.94rem}
+main{padding:2rem 0}
+p+p{margin-top:.8rem}
+.lead{font-size:1.08rem}
+a{color:#00665e;text-underline-offset:.21em;text-decoration-thickness:1px}
+a:focus-visible{outline:3px solid #c88b30;outline-offset:3px}
+nav{display:flex;flex-wrap:wrap;gap:.5rem 1.4rem;padding:1.25rem 0 0}
+section{scroll-margin-top:1.25rem;padding-top:1.65rem;border-top:1px solid #dae3e3;margin-top:1.65rem}
+h2{color:#113437;font-size:1.24rem;margin:0 0 .65rem;letter-spacing:.03em}
+strong{font-weight:650;color:#173e3f}
+aside{border-left:3px solid #15766d;background:#f2f8f7;padding:.9rem 1.15rem;margin-top:1.1rem}
+footer{color:#4c6463;background:#f2f6f6;font-size:.94rem;padding:1.4rem 0}
+@media print{header,footer{background:white;color:black}.time,.brand{color:black}nav{display:none}h2{break-after:avoid}}
+</style>
+</head>
+<body>
+<header><div>
+<div class="brand"><svg aria-hidden="true" viewBox="0 0 16 16" shape-rendering="crispEdges"><path fill="#ffdc8a" d="M2 1h12v9h-1v2h-2v2H9v1H7v-1H5v-2H3v-2H2z"/><path fill="#1e6660" d="M4 3h8v6h-1v2H9v1H7v-1H5V9H4z"/><path fill="#fff" d="M7 4h2v2h2v2H9v2H7V8H5V6h2z"/></svg>2G · 梭哈骑士</div>
+<h1>《梭哈骑士》隐私政策</h1>
+<p class="time">Android 试玩版 0.1.17　<time datetime="2026-12-15">2026 年 12 月 15 日</time>更新并生效</p>
+</div></header>
+<main>
+<p class="lead">我们是《梭哈骑士》的开发者 2G。本政策说明你使用本版游戏时，哪些数据会被处理、如何管理存档，以及怎样联系我们。</p>
+<p>本版为单机游戏，核心玩法无需注册游戏账号或付费。你可以在金币商店自愿观看广告获得奖励。<strong>同意进入游戏不会自动开启广告。拒绝观看或撤回广告授权，均可继续正常游戏。</strong>通过 TapPlay 试玩时，平台服务可能需要联网。</p>
+<nav aria-label="页内导航"><a href="#consent">同意与撤回</a><a href="#rewards">广告与奖励</a><a href="#sdk">接入第三方SDK情况说明</a><a href="#save">存档与清除</a><a href="#services">权限与平台服务</a><a href="#rights">权利与联系</a></nav>
+<section id="consent"><h2>启动游戏前的选择</h2>
+<p>首次打开游戏或本机没有当前政策的有效同意记录时，游戏会先用 Android 原生弹窗显示隐私提示。你可离线阅读《隐私政策》和《接入第三方 SDK 情况说明》。打开文中的外部网站需要联网。</p>
+<p><strong>同意并进入</strong>　游戏使用 Unity 引擎运行。你同意后，游戏才会启动引擎。引擎会通过系统接口读取设备、屏幕信息和<strong>特定类型的传感器列表</strong>，用于适配画面和输入。选择「不同意并退出」，游戏将直接退出，不启动引擎。</p>
+<p><strong>同意记录</strong>　游戏在本机应用数据区保存你同意的政策及 SDK 说明的版本标记。每次启动时，游戏会核对该标记。记录有效时直接进入游戏，撤回同意、清除应用数据或内置说明发生变更后需重新选择。</p>
+<p><strong>查看和撤回</strong>　进入游戏后，点右上角齿轮打开设置，选择「隐私政策」可重新查看本政策和 SDK 说明。点「撤回同意」，再点「撤回并退出」，游戏会删除本机同意记录并退出，保留游戏存档。下次打开时会再次征求你的同意。</p>
+</section>
+<section id="rewards"><h2>观看广告前的选择</h2>
+<p>在「金币商店」点「广告奖励」，首次使用会单独展示广告隐私说明。只有在你同意广告信息处理并主动点选一项「观看广告」后，游戏才初始化广告服务并请求广告。同意本政策、阅读说明或仅打开商店都不会请求广告。未同意游戏隐私政策时，游戏不会启动广告服务。</p>
+<p>你可在「金币商店 → 广告奖励 → 广告隐私设置」点「不同意」，停止后续广告请求。撤回游戏隐私政策同意后，原广告授权也将失效。游戏在本地记录你的选择、政策版本及本机同意时间标记，不将该标记提供给广告平台。</p>
+<p>每次观看可选抽卡券一张或宠物蛋一枚，完成观看后，游戏收到广告 SDK 的奖励通知才会在本机发放奖励。游戏在本地记录本次奖励类型和随机请求编号，避免同一请求反复发奖。结算或取消后清除本次待处理请求，异常中断时下次请求可替换它。奖励及邮件记录会保存在本地存档中。</p>
+</section>
+<section id="sdk"><h2>接入第三方SDK情况说明</h2>
+<p><strong>SDK 名称</strong>　Unity3d框架（Unity 游戏引擎 6.6，含 Android 运行时和输入系统）。</p>
+<p><strong>提供者</strong>　Unity Technologies SF。Unity 面向中国大陆的隐私政策适用于 Unity Software Inc. 及其关联公司，列明的中国大陆联系单位为优三缔科技（上海）有限公司。</p>
+<p><strong>使用目的和场景</strong>　游戏通过引擎绘制画面、适配屏幕和处理触控。引擎初始化输入系统时，需要判断设备支持哪些输入方式，以便适配不同机型。</p>
+<p><strong>传感器信息</strong>　引擎会读取特定类型传感器列表，了解设备是否支持相应传感器，例如加速度计和陀螺仪。系统返回的信息可能包括传感器类型、名称、厂商、分辨率和最小采样间隔。游戏玩法不要求你摇晃或转动手机，游戏代码也未启用这些传感器来持续采集运动读数。</p>
+<p><strong>调用权限</strong>　Unity 通过 Android 传感器接口查询设备能力，查询普通传感器列表无需申请相机、麦克风、定位或身体传感器权限。游戏不申请高采样率传感器权限，不用运动数据进行画像或广告投放。</p>
+<p><strong>其他信息类型</strong>　引擎会按运行需要读取设备品牌和型号、Android 系统版本、语言、处理器、内存、图形处理器、屏幕分辨率和方向、应用包名和版本等信息。你操作游戏时，引擎会处理触摸位置及按下、滑动、抬起等输入事件。</p>
+<p><strong>收集方式、时机与频率</strong>　你同意本政策后，内置的 Unity 运行时通过 Android 系统接口在设备上直接读取上述信息。游戏冷启动时，引擎会在初始化阶段按需查询设备能力和传感器列表。输入系统重新初始化时可能再次查询，实际次数取决于设备和系统。屏幕信息随显示状态变化更新，触控信息随你的操作处理。</p>
+<p><strong>处理与保存</strong>　游戏在本机使用这些信息完成适配和交互。2G 不把传感器列表写入游戏存档，也未设置接收该列表的服务器。本版关闭了 Unity 引擎诊断数据收集，未启用 Unity Analytics 和 Unity Ads。Unity 提供的不同服务还可能涉及设备标识符（如 Android ID）和网络信息（如 IP 地址）。具体适用范围、处理方式、保存期限及权利申请渠道见 <a href="https://unity.cn/public/legal/china-privacy-policy/" rel="noreferrer">Unity 中国大陆隐私政策</a>。</p>
+<h3>可选激励视频广告</h3>
+<p><strong>何时启用</strong>　你另行同意广告信息处理并主动选择「观看广告」后，游戏才会启用下列服务。游戏通过 uni-AD 请求广告，由泛连（Funlink）提供激励视频。两个 SDK 会通过 Android 接口读取相应信息，并联网与各自的服务端通信。2G 不向广告平台发送游戏存档、角色或宠物资料。</p>
+<p><strong>使用频率</strong>　每次运行游戏时，首次主动选择观看才会初始化广告服务。每次点选时请求相应广告，SDK 会在加载、播放、点击、跳转、关闭或出现异常时按需处理相关事件。游戏不会定时请求广告，也不会在启动时自动播放。</p>
+<h3>uni-AD 原生广告 SDK</h3>
+<p><strong>SDK 名称及提供者</strong>　uni-AD原生广告SDK（Android 5.5.2.0606），由数字天堂（北京）网络技术有限公司（DCloud）提供。</p>
+<p><strong>场景与目的</strong>　你选择观看时，uni-AD 负责连接广告平台、请求和调度广告、传递播放与奖励结果，并用于广告投放、监测、效果统计和归因。</p>
+<p><strong>信息类型</strong>　设备品牌、型号、名称、系统版本、屏幕分辨率与密度、语言、系统时间、时区，应用名称、包名和版本号。广告请求及展示过程中还可能涉及广告位、展示和点击记录、网络类型、IP 地址及浏览器标识（User Agent）。</p>
+<p><strong>保存与联系</strong>　DCloud 说明，在中国境内收集和产生的个人信息保存在境内，在提供服务所需的期限内保留。你可通过 uniad@dcloud.io 联系 DCloud。详情见 <a href="https://dcloud.io/license/uni-ad.html" rel="noreferrer">uni-AD 原生广告 SDK 隐私政策</a>。</p>
+<h3>泛连 Funlink SDK</h3>
+<p><strong>SDK 名称及提供者</strong>　泛连 Funlink SDK（Android 2.8.8，配套的 uni-AD 适配器版本为 2.8.4），由北京泛连科技有限公司提供。</p>
+<p><strong>场景与目的</strong>　你选择观看激励视频时，游戏通过 uni-AD 调用泛连的广告服务。泛连负责选择、加载和展示广告，统计广告效果、分析转化来源、识别作弊，并根据崩溃和性能记录排查故障。</p>
+<p><strong>处理方式与频率</strong>　泛连通过 SDK 和 Android 系统接口获取信息，在初始化及调用相关广告功能时按需处理并向服务端上报。具体频次由 SDK 按功能触发，游戏无法单独设置。泛连说明会采用去标识化、加密传输等措施保护信息。为投放、监测和防作弊，泛连可能向关联公司、广告主、广告代理及监测服务商等合作方提供必要的去标识化或匿名化信息。</p>
+<p><strong>设备和应用信息</strong>　泛连列为必需的信息包括设备品牌、型号和名称，系统版本、上次重启时间，屏幕密度、分辨率，设备语言、时区，以及游戏名称、包名、版本和前后台状态。</p>
+<p><strong>网络、广告和诊断信息</strong>　泛连还将 IP 地址、运营商、Wi-Fi 连接状态、网络信号强度、广告展示、点击和转化记录、崩溃及性能数据列为必需信息。实际能获取的内容受系统版本和权限限制。即使关闭主动获取本机 IP 的选项，服务端仍能看到网络请求的来源 IP 地址。</p>
+<p><strong>可选标识符及应用信息</strong>　泛连列出的可选项包括设备标识符（Android ID、OAID、IMEI）、移动用户识别码（IMSI）、设备 MAC 地址、浏览器标识（User Agent）和应用安装列表，用于广告投放、效果分析、归因及识别作弊。海外设备还可能涉及 Google 广告标识符（GAID）。</p>
+<p><strong>可选位置和传感器信息</strong>　泛连列出的可选项还包括 Wi-Fi 列表、接入点名称和地址（SSID、BSSID）、基站等可用于推断粗略位置的信息，用于广告定向和防作弊。互动广告可能使用重力、加速度、方向、陀螺仪、压力或线性加速度传感器识别摇动等动作。本游戏对这些功能的限制见下文。</p>
+<p><strong>保存与联系</strong>　泛连说明，中国境内用户的个人信息保存在境内，按实现处理目的所需的期限保留，法律允许或要求延长的情形除外。如确需跨境传输，泛连将按适用规定办理。查阅、更正或删除信息可联系 marketing@medproad.com。详情见 <a href="https://www.adfunlink.com/doc/privacy.html" rel="noreferrer">Funlink SDK 隐私政策</a>及<a href="https://www.adfunlink.com/doc/guidelines.pdf" rel="noreferrer">合规使用说明（PDF）</a>。</p>
+<p><strong>未成年人</strong>　未满 18 周岁的玩家请与监护人共同阅读本政策和泛连的隐私政策，取得监护人同意后再选择观看广告。</p>
+<h3>广告的隐私设置和权限</h3>
+<p><strong>使用限制</strong>　游戏仅通过 uni-AD 接入泛连。在你单独同意并选择观看后，游戏才初始化 uni-AD，随即设置隐私选项，并在请求广告前将个性化推荐设为关闭。</p>
+<p><strong>游戏设置</strong>　游戏将 uni-AD 提供的定位、电话状态、运营商、Android ID、OAID、MAC 地址、本机 IP 地址、Wi-Fi 详情、应用安装列表、运行中应用列表、外部存储、录音和传感器开关设为关闭。适配器负责向泛连传递其支持的设置。两家 SDK 的开关覆盖范围不同，泛连仍可能处理上文列出的网络信息和浏览器标识等数据。若你不希望使用这些广告服务，可以拒绝广告授权，继续正常游戏。</p>
+<p><strong>调用权限</strong>　请求和播放广告时，广告服务通过联网权限（INTERNET）加载视频、上报事件，并通过网络状态权限（ACCESS_NETWORK_STATE）判断连接情况。应用声明了保持唤醒权限（WAKE_LOCK），可在播放期间保持设备运行。本游戏不为广告申请定位、读取电话状态、查看 Wi-Fi 详情、查询全部已安装应用或请求安装应用的权限。Unity 为适配设备查询传感器列表的情况见上文。</p>
+<p><strong>撤回与反馈</strong>　你可在「金币商店 → 广告奖励 → 广告隐私设置」中拒绝后续广告请求。撤回不会自动删除平台此前依法保存的记录。如需查询或删除，请通过本政策末尾的方式联系 2G，或直接联系相应平台。若你主动打开广告中的其他应用或网页，请先查看对方的隐私规则。</p>
+</section>
+<section id="save"><h2>游戏记录与本地存档</h2>
+<p>为了在下次进入时恢复进度，游戏会在当前运行环境的本地数据区保存角色成长、金币和抽卡券、装备和宠物、闯关与对战、任务、商店、拍卖、邮件、图鉴及本地排行。音乐、音效和屏幕方向偏好也保存在本地。</p>
+<p>游戏使用设备时间刷新每日任务和商店，使用屏幕尺寸、方向和安全区域调整界面。在提供「复制战报」的场景，只有你主动点击复制时，游戏才将战报写入系统剪贴板，供你自行粘贴分享。游戏不会主动读取剪贴板内容。</p>
+<p>2G 不将游戏存档上传到自建服务器。本地数据通常会保留到你清除、覆盖或删除相应数据为止。TapPlay 试玩存档与独立安装版分开，平台提供的备份、恢复与删除功能请以 TapPlay 中的实际选项为准。</p>
+<aside><p><strong>清除游戏进度</strong>　回到工坊或抽卡页，点右上角齿轮，选择「清档」，再点「确认清档」。当前进度会重置，操作无法在游戏内撤销。音乐、音效和屏幕方向偏好仍会保留，可在设置中调整。</p>
+<p>独立安装版也可在 Android 系统的应用设置中清除本游戏数据。使用 TapPlay 的玩家请管理本游戏的存档，避免误删其他游戏或 TapTap 的数据。</p></aside>
+</section>
+<section id="services"><h2>设备权限与平台服务</h2>
+<p><strong>设备权限</strong>　本版使用系统的应用内部广播保护机制。打开文中的第三方网站时，将通过系统浏览器联网。游戏的核心玩法无需联网，也无需使用相机、麦克风、定位、通讯录、电话或外部存储读写权限。查询设备支持的传感器列表时，Android 系统可能不会单独弹出授权提示，因此我们会在启动引擎前向你说明并征求同意。</p>
+<p><strong>TapTap 与 TapPlay</strong>　平台账号、实名认证、防沉迷、沙盒运行和平台存档服务由易玩（上海）网络科技有限公司提供。使用相应功能时，平台会按照其规则处理所需的账号、设备和使用信息。游戏本身不向你索取身份证件或手机号。详情及平台权利行使渠道见 <a href="https://www.taptap.cn/doc/privacy-policy" rel="noreferrer">TapTap 隐私政策</a>。</p>
+</section>
+<section><h2>保护与保留</h2>
+<p>本地数据由设备系统或 TapPlay 运行环境隔离管理。请妥善保护设备和平台账号。2G 不出售你的个人信息，不使用游戏存档开展定向广告，也不会主动将本地存档传输至境外。除履行法定义务、取得你的授权或法律允许的其他情形外，我们不会向其他主体提供或公开你的个人信息。</p>
+<p>如果你主动联系我们，我们仅使用你提供的站内账号信息、问题描述和相关材料核实并回复请求。在处理所需的最短时间内保留相关材料，目的达到后删除或匿名化，法律另有规定的除外。平台上的消息记录由平台按其政策管理。</p>
+</section>
+<section><h2>未成年人保护</h2>
+<p>本游戏适合 16 周岁及以上玩家。未满 18 周岁的玩家请在监护人指导下阅读本政策并使用游戏，遵守平台的实名认证和防沉迷要求。本游戏不面向不满 14 周岁的儿童。如监护人发现儿童信息被误提供，请联系我们核实和删除。</p>
+</section>
+<section id="rights"><h2>你的权利与联系方式</h2>
+<p>你可在游戏中查看进度、修改设置、撤回同意或清除本地游戏记录。清档与撤回同意可分别操作。本版不设独立游戏账号，无需另行注销。2G 无法远程读取或恢复你的本地存档。</p>
+<p>如需查阅、复制、更正、删除个人信息，撤回授权，提出投诉或咨询隐私问题，请在 <strong>TapTap 内搜索《梭哈骑士》，通过游戏详情页的开发者「2G」站内反馈渠道联系我们</strong>。请注明「隐私反馈」及涉及的版本和问题。请勿在公开评论中发布身份证号、手机号等敏感信息。</p>
+<p>我们会在必要范围内核验请求，并在法定期限内处理和答复。撤回同意不影响此前基于同意进行的处理。如对答复有异议，可以向有关主管部门投诉。</p>
+</section>
+<section><h2>政策更新</h2>
+<p>如游戏功能或信息处理方式变化，我们会更新本页并标明生效日期。涉及个人信息处理目的、方式或种类等重大变化时，我们会以显著方式告知，并在依法需要时重新征得你的同意。</p>
+</section>
+</main>
+<footer><div>2G　·　《梭哈骑士》Android 试玩版</div></footer>
+</body>
+</html>
